@@ -2,6 +2,31 @@
 
 Drop a new file in `effects/`, rebuild then run it. A fixed-size global pixel array, `put_pixel`, and a classic `SDL_PollEvent` loop timed to 60fps. On top of that, CMake auto-discovers every file in `effects/` and registers it by name, no other file needs editing to add a new effect.
 
+## Effects
+
+<table>
+    <tr>
+        <td align="center">
+            <img src="docs/media/plasma.gif" width="320" alt="plasma">
+            <br>
+            <b>plasma</b>
+        </td>
+        <td align="center">
+            <img src="docs/media/starfield.gif" width="320" alt="starfield">
+            <br>
+            <b>starfield</b>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="docs/media/doomfire.gif" width="320" alt="doomfire">
+            <br>
+            <b>doomfire</b>
+        </td>
+        <td></td>
+    </tr>
+</table>
+
 ## Prerequisites
 
 - CMake 3.26+
@@ -50,10 +75,6 @@ cmake --build build
 ```
 
 CMake re-scans `effects/` automatically when a file is added or removed (confirmed reliable on Ninja and Visual Studio; on other generators you may need to re-run `cmake -S . -B build` once by hand).
-
-## Effects included
-
-`plasma`, `starfield`, `doomfire`.
 
 ## Limits, deliberately
 
